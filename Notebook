@@ -14,3 +14,4 @@ Django REST Framework adds features
 API test client```
 
 30-mocking= يمكن مشان تفادي ارسال الايميل في ال test او استجابة وهمية
+60-   drf-spectacular
